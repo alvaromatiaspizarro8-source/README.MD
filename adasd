@@ -1,0 +1,18 @@
+#Certificación de Cableado UTP - Cat 6
+#Documentación técnica sobre estándares y pruebas de conectividad.
+
+#Estándares Utilizados
+#TIA/EIA-568-B:** (El que más usamos acá).
+#ISO/IEC 11801:** Estándar internacional.
+
+#Herramientas de Certificación
+|ping| Herramienta | Función |
+|---|---|
+| 1 |
+| 2 | **Certificador Fluke** | Mide diafonía y pérdida de inserción. |
+| 3 | **Generador de Tonos** | Pa' pillar los cables en el rack. |
+| 4 | **Crimping Tool** | Pa' armar los conectores RJ-45. |
+
+## 📉 Resultados de las Pruebas
+> [!IMPORTANT]
+> Todos los puntos de red pasaron la prueba de Continuidad y Mapeo de Cables.
